@@ -1,2 +1,3 @@
 <h1>Dependencies</h1>
-```pip install pycomm3```
+
+<p>pip install pycomm3</p>
