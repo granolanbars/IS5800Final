@@ -1,0 +1,24 @@
+title: CyberAv3ngers IOCONTROL C2 Communication
+id: b64abbe1-6c23-43ea-85dc-aafbf96b1f68
+status: experimental
+description: Detects network communication associated with the IOCONTROL malware used by CyberAv3ngers against IoT/OT critical infrastructure.
+references:
+    - https://claroty.com/team82/research/inside-a-new-ot-iot-cyber-weapon-iocontrol
+author: Nolan Franklin
+date: 2026-04-23
+tags:
+    - attack.command_and_control
+    - attack.t1071.001
+logsource:
+    category: firewall
+    product: network
+detection:
+    selection:
+        dst_hostname|contains:
+            - 'tylarion867mino.com'
+            - 'ocferda.com'
+        dst_ip: '159.100.6.69'
+    condition: selection
+falsepositives:
+    - None expected
+level: high
